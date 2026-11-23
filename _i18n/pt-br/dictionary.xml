@@ -246,7 +246,6 @@
   <block id="71b0cde5c82d4fce43062f4c6ab6ffed" category="paragraph">O tipo de criptografia mais forte disponível atualmente para Kerberos é AES-256-CTS-HMAC-SHA1.  O Google Cloud NetApp Volumes é compatível com AES-256-CTS-HMAC-SHA1, AES-128-CTS-HMAC-SHA1, DES3 e DES para NFS.  Ele também suporta ARCFOUR-HMAC (RC4) para tráfego CIFS/SMB, mas não para NFS.</block>
   <block id="59417c70dd426d4c6a1a81a09043bb7b" category="paragraph">O Kerberos fornece três níveis de segurança diferentes para montagens NFS que oferecem opções de quão forte a segurança do Kerberos deve ser.</block>
   <block id="710c8a535ea62cee124026e31e71a5bd" category="inline-link">Opções de montagem comuns</block>
-  <block id="e67cbf2de1080fc7770dec46df05c0e9" category="paragraph">De acordo com a RedHat<block ref="1849b335749f623c227052141b2e8b11" category="inline-link-rx"></block> documentação:</block>
   <block id="babd6b3b4aea27ca41d56a231f2625af" category="paragraph">Como regra geral, quanto mais o nível de segurança do Kerberos precisa fazer, pior é o desempenho, pois o cliente e o servidor gastam tempo criptografando e descriptografando operações NFS para cada pacote enviado.  Muitos clientes e servidores NFS oferecem suporte para descarregamento AES-NI para as CPUs para uma melhor experiência geral, mas o impacto do Kerberos 5p (criptografia completa de ponta a ponta) no desempenho é significativamente maior que o impacto do Kerberos 5 (autenticação do usuário).</block>
   <block id="986c123032dbfdac18bc180d1a2c3562" category="paragraph">A tabela a seguir mostra as diferenças no que cada nível faz pela segurança e desempenho.</block>
   <block id="f12149bd43eabe8557e021017cfb9b1f" category="cell">Nível de segurança</block>
@@ -1318,7 +1317,6 @@
   <block id="9e925e9341b490bfd3b4c4ca3b0c1ef2" category="inline-link-macro">esse</block>
   <block id="bc4ca673b1da75d1fc9d8fb4c7d5be52" category="admonition">Lembre-se do seguinte: - Crie uma chave ssh pública e privada para fornecer ao instalador.  Essas chaves serão usadas para fazer login nos nós mestre e de trabalho, se necessário.  - Baixe o programa instalador do instalador assistido.  Este programa é usado para inicializar as VMs que você cria no ambiente VMware vSphere para os nós mestre e de trabalho.  - As VMs devem ter os requisitos mínimos de CPU, memória e disco rígido.  (Consulte os comandos vm create em<block ref="ad56d2cae35f81c0593c34aac3d8101d" category="inline-link-macro-rx"></block> página para os nós mestre e de trabalho que fornecem essas informações) - O diskUUID deve ser habilitado em todas as VMs.  - Crie no mínimo 3 nós para o mestre e 3 nós para o trabalhador.  - Assim que forem descobertos pelo instalador, ative o botão de alternância de integração do VMware vSphere.</block>
   <block id="5ee7e5d095a85988457e6852e94af6e8" category="example-title">Instalar o Advanced Cluster Management no cluster Hub</block>
-  <block id="643c48205940ae10b1f2c5f6f8aa5f64" category="paragraph">Ele é instalado usando o Advanced Cluster Management Operator no Hub Cluster.  Consulte as instruções<block ref="4bb39576c102d9630dc961b3998ecbd9" category="inline-link-macro-rx"></block> .</block>
   <block id="c0090a527266898baf1b6d9a9978eeb3" category="example-title">Instalar dois clusters OCP adicionais (Origem e Destino)</block>
   <block id="a4fcf9c2586b5e93f63d9c1290438839" category="list-text">Os clusters adicionais podem ser implantados usando o ACM no Hub Cluster.</block>
   <block id="4cb2dca6265c22cd883513131d603c5f" category="example-title">Configurar o armazenamento NetApp ONTAP</block>
@@ -1463,7 +1461,6 @@
   <block id="8b35ba920859760c3b7ab07c1f52df88" category="inline-link-macro">Documentação do produto da plataforma OpenShift Container</block>
   <block id="010bce66eda52af8597098e33d12e767" category="inline-link-macro">Instalando clusters de plataforma de contêiner OpenShift</block>
   <block id="9e4f27bab2ba4dcc223eabe15d060c22" category="inline-link-macro">Documentação avançada do produto de gerenciamento de cluster</block>
-  <block id="0de84e35816fe2bf24a2d62358c71ec0" category="list-text"><block ref="0de84e35816fe2bf24a2d62358c71ec0" category="inline-link-macro-rx"></block></block>
   <block id="1a28b2dbd24896f9ae4e7ea905e79d07" category="inline-link-macro">Criando um cluster usando o ACM</block>
   <block id="88c39d9e07dd53d7dfe71bcc634dd892" category="inline-link-macro">Implantando o Red Hat Quay no OpenShift</block>
   <block id="10f0fa4079121b371145e16713fdbb44" category="inline-link-macro">Trident</block>
@@ -6113,10 +6110,7 @@
   <block id="b67b5c15053211b1d63473f9df5b1ab8" category="list-text">Obtenha o programa de instalação e o segredo de pull e implante o cluster seguindo os passos fornecidos na documentação <block ref="072197b16ac4bac15f286e5c622d9439" category="inline-link-macro-rx"></block>.</block>
   <block id="bd203bf7c34fef7dccc4c39161c78dc8" category="admonition">Você também pode criar o cluster na AWS a partir do console Hybrid Cloud do OpenShift. Consulte <block ref="adab8e48d805755a937b8ae49e0ee7b7" category="inline-link-macro-rx"></block> para obter instruções.</block>
   <block id="b272b3fad6d7e2dc24417fce138d59f0" category="list-text"><block ref="b272b3fad6d7e2dc24417fce138d59f0" category="inline-link-macro-rx"></block></block>
-  <block id="2e5e19e6aa211b5fbf5ec029c54234c3" category="list-text"><block ref="2e5e19e6aa211b5fbf5ec029c54234c3" category="inline-link-macro-rx"></block></block>
   <block id="ae28a5decafe6d5c821bf3f3af745b68" category="list-text"><block ref="ae28a5decafe6d5c821bf3f3af745b68" category="inline-link-macro-rx"></block></block>
-  <block id="b538fa533b3feb4047e609177c09e0c1" category="list-text"><block ref="b538fa533b3feb4047e609177c09e0c1" category="inline-link-macro-rx"></block></block>
-  <block id="8c6518684f03117be0fa781cb78c25fd" category="list-text"><block ref="8c6518684f03117be0fa781cb78c25fd" category="inline-link-macro-rx"></block></block>
   <block id="122f25fa4135a6f278aee53402db3807" category="list-text"><block ref="122f25fa4135a6f278aee53402db3807" category="inline-link-macro-rx"></block></block>
   <block id="1bc28ada1e3a8c93363efbd956281f27" category="list-text"><block ref="1bc28ada1e3a8c93363efbd956281f27" category="inline-link-macro-rx"></block></block>
   <block id="f16dd96ff15aa34fe7db06e2c8c45330" category="list-text"><block ref="ce06c104c0af95b337c108430c00cd74" category="inline-link-macro-rx"></block> - O Verda (código aberto) possui uma coleção de hooks de execução de referência para aplicações populares nativas da nuvem com uso intensivo de dados</block>
@@ -6313,4 +6307,10 @@
   <block id="cda22072a0914c289d071ab25b6c1978" category="sidebar">NetApp Recuperação de desastres para datastores VMFS</block>
   <block id="51f76c45eb7b32a058fa55ae940a99f6" category="sidebar">Recuperação de desastres para datastores NFS</block>
   <block id="6de29981a8cf2b52481f931babfac751" category="sidebar">Recuperação de desastres para datastores VMFS</block>
+  <block id="a1eed947bb61e8bc603007f81e00de2e" category="paragraph">Conforme a documentação da RedHat<block ref="c27a12af4b20a1ce93e32b79d2b84a68" category="inline-link-rx"></block>:</block>
+  <block id="10d4600ffb9809c11fd9fbcccc467f7b" category="paragraph">Você instala isso usando o Advanced Cluster Management Operator no Hub Cluster. Consulte as instruções <block ref="e42622b652f9818f19937989d1f442be" category="inline-link-macro-rx"></block>.</block>
+  <block id="cf6d8997b5ec040231c35073edec56e3" category="list-text"><block ref="cf6d8997b5ec040231c35073edec56e3" category="inline-link-macro-rx"></block></block>
+  <block id="e3e35e1b84c784f9defb3d94a3007b10" category="list-text"><block ref="e3e35e1b84c784f9defb3d94a3007b10" category="inline-link-macro-rx"></block></block>
+  <block id="07d84ad3f5d033273b418d24d10bfcee" category="list-text"><block ref="07d84ad3f5d033273b418d24d10bfcee" category="inline-link-macro-rx"></block></block>
+  <block id="fda45d1fe193d65714509cae66e08eed" category="list-text"><block ref="fda45d1fe193d65714509cae66e08eed" category="inline-link-macro-rx"></block></block>
 </blocks>

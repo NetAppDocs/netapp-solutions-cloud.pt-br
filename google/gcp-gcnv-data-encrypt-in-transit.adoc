@@ -56,7 +56,7 @@ O tipo de criptografia mais forte disponível atualmente para Kerberos é AES-25
 
 O Kerberos fornece três níveis de segurança diferentes para montagens NFS que oferecem opções de quão forte a segurança do Kerberos deve ser.
 
-De acordo com a RedHat https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/storage_administration_guide/s1-nfs-client-config-options["Opções de montagem comuns"^] documentação:
+Conforme a documentação da RedHat https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/html/storage_administration_guide/s1-nfs-client-config-options["Opções de montagem comuns"^]:
 
 ....
 sec=krb5 uses Kerberos V5 instead of local UNIX UIDs and GIDs to authenticate users.

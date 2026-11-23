@@ -46,7 +46,7 @@ TIP: Lembre-se do seguinte: - Crie uma chave ssh pública e privada para fornece
 .Instalar o Advanced Cluster Management no cluster Hub
 [%collapsible%open]
 ====
-Ele é instalado usando o Advanced Cluster Management Operator no Hub Cluster.  Consulte as instruçõeslink:https://access.redhat.com/documentation/en-us/red_hat_advanced_cluster_management_for_kubernetes/2.7/html/install/installing#doc-wrapper["aqui"] .
+Você instala isso usando o Advanced Cluster Management Operator no Hub Cluster. Consulte as instruções link:https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_management_for_kubernetes/2.7/html/install/installing#doc-wrapper["aqui"^].
 
 ====
 .Instalar dois clusters OCP adicionais (Origem e Destino)
