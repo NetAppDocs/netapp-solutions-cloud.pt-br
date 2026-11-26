@@ -174,7 +174,7 @@ image:aws-fsx-guest-026.png["Figura mostrando diálogo de entrada/saída ou repr
 video::0d03e040-634f-4086-8cb5-b01200fb8515[panopto]
 O tráfego iSCSI para FSx atravessa o VMware Transit Connect/AWS Transit Gateway por meio das rotas fornecidas na seção anterior.  Para configurar um LUN no Amazon FSx ONTAP, siga a documentação encontradalink:https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/supported-fsx-clients.html["aqui"] .
 
-Em clientes Linux, certifique-se de que o daemon iSCSI esteja em execução.  Após o provisionamento dos LUNs, consulte as orientações detalhadas sobre a configuração do iSCSI com o Ubuntu (como exemplo)link:https://ubuntu.com/server/docs/service-iscsi["aqui"] .
+Nos clientes Linux, certifique-se de que o daemon do iSCSI esteja em execução. Após o provisionamento dos LUNs, consulte as orientações detalhadas sobre a configuração do iSCSI com Ubuntu (como exemplo) link:https://ubuntu.com/server/docs/how-to/storage/iscsi-initiator-or-client/["aqui"^].
 
 Neste artigo, a conexão do iSCSI LUN a um host Windows é descrita:
 
@@ -445,7 +445,7 @@ Quando um novo LUN é acessado pela primeira vez pelo host Windows, ele não tem
 
 image:aws-cvo-guest-034.png["Figura mostrando diálogo de entrada/saída ou representando conteúdo escrito"]
 
-Nos clientes Linux, certifique-se de que o daemon iSCSI esteja em execução.  Depois que os LUNs forem provisionados, consulte as orientações detalhadas sobre a configuração do iSCSI para sua distribuição Linux.  Por exemplo, a configuração iSCSI do Ubuntu pode ser encontradalink:https://ubuntu.com/server/docs/service-iscsi["aqui"] .  Para verificar, execute lsblk cmd no shell.
+Nos clientes Linux, certifique-se de que o daemon do iSCSI esteja em execução. Após o provisionamento dos LUNs, consulte as orientações detalhadas sobre a configuração do iSCSI para sua distribuição Linux. Por exemplo, a configuração do iSCSI no Ubuntu pode ser encontrada link:https://ubuntu.com/server/docs/how-to/storage/iscsi-initiator-or-client/["aqui"^]. Para verificar, execute o comando lsblk no shell.
 
 ====
 .Montar Cloud Volumes ONTAP Volumes no cliente Linux
